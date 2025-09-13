@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Farmket - Download App</title>
+  <link rel="stylesheet" href="style.css">
+  <!-- Font Awesome for icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="ffff.png">
+</head>
+<body>
+  <!-- Floating Leaves Background -->
+  <div class="floating-leaves">
+    <i class="fas fa-leaf leaf"></i>
+    <i class="fas fa-leaf leaf"></i>
+    <i class="fas fa-leaf leaf"></i>
+    <i class="fas fa-leaf leaf"></i>
+  </div>
+
+  <!-- Navigation Bar -->
+  <nav class="navbar fade-in">
+    <div class="nav-left">
+      <img src="farm.png" alt="Farmket" class="logo">
+      <h1>Farmket</h1>
+    </div>
+    <div class="nav-right">
+      <a href="#" class="btn download"><i class="fas fa-download"></i> Download</a>
+      <div class="theme-toggle">
+        <i class="fas fa-sun"></i>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero fade-in">
+    <div class="hero-container">
+      <!-- Left Side Text -->
+      <div class="hero-text">
+        <h2>Beta Testing Download</h2>
+        <p>You are among the chosen few to try the Farmket App early.  
+        Download now and be part of something special!</p>
+        <a href="#" class="btn download pulse"><i class="fas fa-download"></i> Download Beta</a>
+      </div>
+
+      <!-- Right Side Image (Main) -->
+      <div class="hero-img">
+        <img src="pic_veal.jpg" alt="Farmket App Preview" class="main-img">
+        <!-- Extra Animated Images -->
+        <img src="farmers.jpg" alt="Fresh Fruit" class="extra-img img1">
+        <img src="fruit.jpg" alt="Vegetables" class="extra-img img2">
+      </div>
+    </div>
+  </section>
+
+  <!-- Features Intro -->
+  <section class="features-intro fade-in">
+    <h2>Why Choose Farmket?</h2>
+    <p>Farmket brings fresh food directly from farmers to your doorstep.</p>
+  </section>
+
+  <!-- Feature Cards -->
+  <section class="feature-cards fade-in">
+    <div class="card bounce">
+      <i class="fas fa-seedling"></i>
+      <h3>Fresh Produce</h3>
+      <p>Get the freshest produce straight from the farm.</p>
+    </div>
+    <div class="card bounce">
+      <i class="fas fa-tractor"></i>
+      <h3>Direct Farmers</h3>
+      <p>Support local farmers with direct purchases.</p>
+    </div>
+    <div class="card bounce">
+      <i class="fas fa-credit-card"></i>
+      <h3>Easy Payments</h3>
+      <p>Seamless and secure payment options.</p>
+    </div>
+    <div class="card bounce">
+      <i class="fas fa-truck"></i>
+      <h3>Fast Delivery</h3>
+      <p>Quick and reliable delivery to your home.</p>
+    </div>
+  </section>
+
+  <!-- Video Cards -->
+  <section class="video-cards fade-in">
+    <div class="video-card float">
+      <div class="video-placeholder">Video 1</div>
+      <p>Experience how Farmket makes shopping easier and faster.</p>
+    </div>
+    <div class="video-card float">
+      <div class="video-placeholder">Video 2</div>
+      <p>See how farmers benefit directly from your purchases.</p>
+    </div>
+    <div class="video-card float">
+      <div class="video-placeholder">Video 3</div>
+      <p>Enjoy a seamless payment and delivery experience.</p>
+    </div>
+  </section>
+
+  <!-- Video Buttons -->
+  <div class="video-buttons fade-in">
+    <a href="#" class="btn ios glow"><i class="fab fa-apple"></i> Download for iOS</a>
+    <a href="#" class="btn android glow"><i class="fab fa-android"></i> Download for Android</a>
+  </div>
+
+  <!-- Footer -->
+  <footer class="fade-in">
+    <p>&copy; 2025 Farmket. All Rights Reserved.</p>
+    <div class="footer-icons">
+      <a href="#"><i class="fab fa-facebook"></i></a>
+      <a href="#"><i class="fab fa-twitter"></i></a>
+      <a href="#"><i class="fab fa-instagram"></i></a>
+    </div>
+  </footer>
+
+  <script>
+    // Theme Toggle Script
+    const toggle = document.querySelector('.theme-toggle');
+    const icon = toggle.querySelector('i');
+
+    toggle.addEventListener('click', () => {
+      document.body.classList.toggle('dark-theme');
+      if (document.body.classList.contains('dark-theme')) {
+        icon.classList.remove('fa-sun');
+        icon.classList.add('fa-moon');
+      } else {
+        icon.classList.remove('fa-moon');
+        icon.classList.add('fa-sun');
+      }
+    });
+  </script>
+</body>
+</html>
